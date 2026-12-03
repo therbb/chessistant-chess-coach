@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+shots/
+*.png
+node_modules/
+*_chesscom.pgn
+data/status.json
+data/update.log
+data/.rebuild
+data/puzzle_evals.json
+data/accounts.json
+data/review/
+!docs/screenshots/*.png
+
+# Yerel/özel: public repoya asla girmez
+.env
+CLAUDE.local.md

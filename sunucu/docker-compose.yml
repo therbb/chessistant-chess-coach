@@ -1,0 +1,17 @@
+# ~/stacks/satranc/docker-compose.yml  (kaynak: chess/sunucu/, deploy.py kodu ./app'e yükler)
+services:
+  satranc:
+    build: .
+    image: satranc-servis
+    container_name: satranc
+    user: "1000:1000"
+    environment:
+      - OUT_DIR=/out
+      - ANALYZE_PROCS=2
+      - TZ=Europe/Istanbul
+    volumes:
+      - ./app:/app
+      - ../caddy/satranc:/out
+    ports:
+      - "127.0.0.1:8801:8801"
+    restart: unless-stopped

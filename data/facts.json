@@ -1,0 +1,152 @@
+{
+ "n": 387,
+ "w": 197,
+ "l": 177,
+ "d": 13,
+ "blunders": 823,
+ "bl_per_game": 2.1,
+ "def_share": 78,
+ "att": 150,
+ "def": 543,
+ "decisive_def_share": 69,
+ "losses": 177,
+ "lc": {
+  "rakibin tehdidini görmedi": 40,
+  "taktik fırsatı kaçırdı": 12,
+  "rakibin taktiğine düştü": 32,
+  "taşını korumasız kareye koydu": 38,
+  "pozisyonel / plansız hamle": 14,
+  "süre": 12,
+  "yavaş kayıp": 17,
+  "mat tehdidini görmedi": 12
+ },
+ "med_bl": 9,
+ "med_all": 7,
+ "fast_bl": 55,
+ "fast_all": 64,
+ "phase": {
+  "orta oyun": 464,
+  "açılış": 220,
+  "oyun sonu": 139
+ },
+ "last": {
+  "10 dk": 587,
+  "5 dk": 282
+ },
+ "first_date": "2024.12.13",
+ "last_date": "2026.11.25",
+ "tc": {
+  "5 dk": 192,
+  "10 dk": 153,
+  "daily": 10,
+  "3 dk": 26,
+  "15 dk": 6
+ },
+ "open_rows": [
+  {
+   "name": "Caro-Kann",
+   "color": "Siyah",
+   "n": 122,
+   "wdl": "56–1–65",
+   "score": 46,
+   "ev": "eşit"
+  },
+  {
+   "name": "e4 e5 (rakip sıra dışı)",
+   "color": "Beyaz",
+   "n": 23,
+   "wdl": "15–1–7",
+   "score": 67,
+   "ev": "+1,6"
+  },
+  {
+   "name": "İtalyan",
+   "color": "Beyaz",
+   "n": 22,
+   "wdl": "12–2–8",
+   "score": 59,
+   "ev": "+2,1"
+  },
+  {
+   "name": "Vezir piyonu açılışı",
+   "color": "Siyah",
+   "n": 20,
+   "wdl": "11–1–8",
+   "score": 58,
+   "ev": "eşit"
+  },
+  {
+   "name": "London",
+   "color": "Beyaz",
+   "n": 19,
+   "wdl": "13–1–5",
+   "score": 71,
+   "ev": "+4,0"
+  },
+  {
+   "name": "İspanyol (Ruy Lopez)",
+   "color": "Beyaz",
+   "n": 17,
+   "wdl": "7–0–10",
+   "score": 41,
+   "ev": "eşit"
+  },
+  {
+   "name": "Viyana",
+   "color": "Beyaz",
+   "n": 17,
+   "wdl": "8–1–8",
+   "score": 50,
+   "ev": "+2,8"
+  },
+  {
+   "name": "Petrov",
+   "color": "Beyaz",
+   "n": 12,
+   "wdl": "8–0–4",
+   "score": 67,
+   "ev": "+2,5"
+  },
+  {
+   "name": "İskandinav",
+   "color": "Beyaz",
+   "n": 12,
+   "wdl": "5–0–7",
+   "score": 42,
+   "ev": "eşit"
+  },
+  {
+   "name": "Fransız",
+   "color": "Beyaz",
+   "n": 8,
+   "wdl": "3–0–5",
+   "score": 38,
+   "ev": "+0,8"
+  },
+  {
+   "name": "Philidor",
+   "color": "Beyaz",
+   "n": 8,
+   "wdl": "3–1–4",
+   "score": 44,
+   "ev": "+1,0"
+  }
+ ],
+ "won_lost": 70,
+ "by_site": {
+  "chesscom": 361,
+  "lichess": 26
+ },
+ "by_tc": {
+  "5 dk": {
+   "n": 192,
+   "score": 48,
+   "bl": 2.2
+  },
+  "10 dk": {
+   "n": 153,
+   "score": 58,
+   "bl": 2.12
+  }
+ }
+}

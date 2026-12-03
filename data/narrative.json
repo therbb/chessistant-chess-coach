@@ -1,0 +1,48 @@
+{
+  "title": "Kayıplarının üçte ikisi aynı yerden geliyor: rakibin son hamlesine bakmamak",
+  "lede": "{n} oyununun ({first_month} – {last_month}) her hamlesi Stockfish ile incelendi. 10. hamleyi gören oyunlarının %72'sinde o noktada eşit ya da öndesin. Puanı orta oyunda, rakibin bir önceki hamlesinin neyi tehdit ettiğini kontrol etmeden oynadığın anlarda kaybediyorsun. Aşağıdaki tahtada bu anlardan {n_puzzles} tanesi var, hepsi kendi oyunlarından.",
+  "figs": [
+    {
+      "v": "%{def_loss_share}",
+      "l": "kaybı belirleyen hatanın savunma hatası olduğu oyunlar",
+      "red": true
+    },
+    {
+      "v": "{won_lost}",
+      "l": "kazanır durumdayken kaybettiğin oyun ({losses} kayıptan)"
+    },
+    {
+      "v": "{bl_per_game}",
+      "l": "oyun başına büyük hata"
+    },
+    {
+      "v": "{last10}",
+      "l": "Chess.com 10 dk puanın (5 dk: {last5})"
+    }
+  ],
+  "loss_title": "Oyunu ne kaybettiriyor?",
+  "loss_lede": "{losses} kaybının her birinde oyunu geri dönülmez şekilde kaybettiren hamle bulundu ve türüne göre ayrıldı. Kırmızılar savunma hataları, yani rakibin ne yaptığını görmemek: {def_losses} kayıp (%{def_loss_share}). Taktik fırsatı kaçırdığın için kaybettiğin oyun sadece {att_losses}.",
+  "time_title": "Sorun hız değil, neye baktığın",
+  "time_lede": "Büyük hataları aceleyle yapmıyorsun. Bu hamlelerde ortanca {med_bl} saniye düşünmüşsün, tüm hamlelerde {med_all}. Süre harcıyorsun, ama o süre rakibin tehditlerine gitmiyor.",
+  "time_note": "Hamle başına düşünme süresinin dağılımı, ilk 5 hamle hariç. Kırmızı: büyük hata yapılan hamleler. Gri: tüm hamleler.",
+  "phase_title": "Hatalar orta oyunda yoğunlaşıyor",
+  "phase_lede": "{blunders} büyük hatanın yarısından fazlası orta oyunda, 11. hamleden sonra ve taşlar hâlâ tahtadayken. Açılışta da hata yapıyorsun ama rakiplerin daha çok yapıyor: bu oyunların yarısında 10. hamlede en az bir piyon öndesin.",
+  "open_title": "Açılış karnesi",
+  "open_lede": "En az 7 kez oynadığın açılışlar. \"Tipik durum\", 11. hamle başındaki motor değerlendirmesinin ortancası, senin açından (+1 ≈ bir piyon önde). Caro-Kann'da 113 oyunda 10. hamleye eşit çıkıyorsun ama skorun %45 kalıyor. Yani sorun açılışın kendisi değil, sonrası.",
+  "rating_lede": "Chess.com 10 dk puanın 100 civarından {last10} oldu (en yüksek {peak10}, {peak10_month}). Oyun başına büyük hata ilk 150 oyunda {bl_first}, son 100 oyunda {bl_last}. Bir sonraki sıçrama bu sayının düşmesinden gelecek. Çizgiler son 5 oyunun ortalaması, boşluk oynamadığın dönem.",
+  "plan": [
+    {
+      "h": "Her gün 15 dk tahta çalışması",
+      "t": "Yukarıdaki {n_puzzles} pozisyonla başla: önce sadece 'Tehdidi gör' türünden 5 pozisyonluk bir egzersiz kur, sonra 'Karışık'a geç. Hamleyi tıklamadan önce rakibin son hamlesinin neye saldırdığını yüksek sesle söyle."
+    },
+    {
+      "h": "Oyunlar: 10 dk ya da 15+10",
+      "t": "5 dakikada skorun %48, 10 dakikada %58. Alışkanlık oturana kadar 5 dakikayı bırak, her hamlede üç soruyu sormaya vaktin olsun."
+    },
+    {
+      "h": "Oynadıkça yeni pozisyonlar",
+      "t": "Oyun bitince sayfanın başındaki 'Yeni oyunları çek' düğmesine bas. Chess.com ve Lichess'teki yeni oyunların aynı analizden geçer, tahtaya yeni pozisyonlar gelir. Hedef: oyun başına {bl_per_game} büyük hatadan 1,5'e."
+    }
+  ],
+  "method": "Yöntem: {n} oyun (Chess.com {n_chesscom}, Lichess {n_lichess}; {first_month} – {last_month}). Her pozisyon Stockfish ile hamle başına 50 bin düğümle değerlendirildi. Büyük hata: kazanma şansını en az 20 puan düşüren hamle. Hata türleri otomatik kurallarla ayrıldı, tek tek bakıldığında bazıları başka bir türe de girebilir. Tahtadaki pozisyonlarda her yasal hamle ayrıca değerlendirildi, en iyi hamleye yakın olanlar doğru sayılıyor."
+}
