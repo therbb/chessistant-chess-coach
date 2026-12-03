@@ -1,0 +1,4 @@
+# GitHub language stats: build output and data aren't source code
+index.html linguist-generated
+data/** linguist-generated
+vendor/** linguist-vendored
